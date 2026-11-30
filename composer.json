@@ -1,0 +1,15 @@
+{
+    "autoload": {
+        "psr-4": {
+            "Aoc\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.4"
+    }
+}

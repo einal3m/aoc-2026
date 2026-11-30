@@ -1,0 +1,15 @@
+# Composer dependencies — rebuilt from composer.lock with `composer install`
+/vendor/
+
+# Composer executable — install Composer globally instead
+/composer.phar
+
+# PHPUnit caches
+.phpunit.result.cache
+.phpunit.cache/
+
+# Advent of Code puzzle inputs — AoC asks that these aren't shared
+input.txt
+
+# macOS Finder metadata
+.DS_Store
