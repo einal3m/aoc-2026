@@ -42,8 +42,8 @@ class Day03
                 $topLeft = $orderedGrid[$i];
                 $topRight = $orderedGrid[$j];
 
-                $xDiff = $topRight->x - $topLeft->x;
-                $yDiff = $topRight->y - $topLeft->y;
+                $xDiff = $topRight->x - $topLeft->x; // 3
+                $yDiff = $topRight->y - $topLeft->y; // 1
 
                 $bottomLeft = new Point($topLeft->x - $yDiff, $topLeft->y + $xDiff);
                 $bottomRight = new Point($topRight->x - $yDiff, $topRight->y + $xDiff);
