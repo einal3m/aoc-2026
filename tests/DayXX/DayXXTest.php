@@ -22,7 +22,7 @@ class DayXXTest extends TestCase
 
         echo "\n";
         echo "--------------------------\n";
-        echo "Answer to Day 01 Part One\n";
+        echo "Answer to Day XX Part One\n";
         echo new DayXX()->part1($input);
         echo "\n--------------------------\n";
         $this->assertSame(0, 0);
@@ -40,7 +40,7 @@ class DayXXTest extends TestCase
 
         echo "\n";
         echo "--------------------------\n";
-        echo "Answer to Day 01 Part Two\n";
+        echo "Answer to Day XX Part Two\n";
         echo new DayXX()->part2($input);
         echo "\n--------------------------\n";
         $this->assertSame(0, 0);
